@@ -10,6 +10,6 @@ Cocktail make us can not drink a beer as non-cocktail version anymore
 
 I curse it! If Illuminati is exist, cocktail is may innvented by them. god-damb! why they innvent it? even they are not Illuminati!
 
-If you think this code is good to pay me an beer, then send it to  7777025065138 KakaoBank (I'll update this adress to Paypal. just wait a minute. I'll find my passport) please. to make me drink a cup of coke as an Coke Beer Mix Diesel
+If you think this code is good to pay me an beer, then send it to  7777025065138 KakaoBank (I'll update this adress to Paypal. just wait a minute. I'll find my passport) please. to make me drink a cup of coke as an Cola-beer mix diesel
 
 Damb. I wanna be a ADULT
